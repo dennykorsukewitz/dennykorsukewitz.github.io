@@ -60,6 +60,11 @@
 ![Znuny-QuickDelete](assets/img/screenshots/Screenshot-Znuny-QuickDelete.png)
 ![Znuny-QuickDelete](assets/img/screenshots/Screenshot-Znuny-QuickDelete-Dark.png)
 
+## Znuny-SkinCollection
+
+![Znuny-SkinCollection](assets/img/screenshots/Screenshot-Znuny-SkinCollection.png)
+![Znuny-SkinCollection](assets/img/screenshots/Screenshot-Znuny-SkinCollection-Dark.png)
+
 ## Znuny-UBInventory
 
 ![Znuny-UBInventory](assets/img/screenshots/Screenshot-Znuny-UBInventory.png)
